@@ -3,7 +3,7 @@
 <body>
 
 <?php
-echo 'vutthiphat nitipakorn s19 6830202418';
+echo 'vutthiphat nitipakorn s19 6830202418<br>';
 
 $age = (4 * 5) - 1;
 $color = 'red';
