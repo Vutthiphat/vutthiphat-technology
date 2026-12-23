@@ -26,7 +26,7 @@ if ($age >= 18) {
 switch($color){
     case 'red':
         echo 'ชอบสีเเดง<br>';
-        bresk;
+        break;
     case 'blue':
         echo 'ชอบสีน้ำเงิน<br>';
         break;
